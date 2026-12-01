@@ -33,12 +33,16 @@ const codingProfiles = [
   {
     title: "CodeChef",
     description: "Competitive programming",
+    link: "https://www.codechef.com/users/ganesh_12_11",
     icon: Code2,
+    image: "https://codechef-readme-stats.onrender.com/ganesh_12_11?v=1"
   },
   {
-    title: "HackerRank",
+    title: "CodeForces",
     description: "Strengthening fundamentals",
+    link: "https://codeforces.com/profile/ganeshmanchala",
     icon: Code2,
+    image: "https://cp-rating-api.vercel.app/codeforces/ganeshmanchala"
   },
 ];
 
