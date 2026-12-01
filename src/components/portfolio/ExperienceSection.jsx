@@ -42,7 +42,7 @@ const codingProfiles = [
     description: "Strengthening fundamentals",
     link: "https://codeforces.com/profile/ganeshmanchala",
     icon: Code2,
-    image: "https://cp-rating-api.vercel.app/codeforces/ganeshmanchala"
+    image: "https://codeforces-readme-stats.vercel.app/api/card?username=ganeshmanchala"
   },
 ];
 
