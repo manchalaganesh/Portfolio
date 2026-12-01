@@ -35,7 +35,7 @@ const codingProfiles = [
     description: "Competitive programming",
     link: "https://www.codechef.com/users/ganesh_12_11",
     icon: Code2,
-    image: "https://codechef-readme-stats.onrender.com/ganesh_12_11?v=1"
+    image: "https://codechef-stats.tashif.codes/ganesh_12_11/stats/svg"
   },
   {
     title: "CodeForces",
