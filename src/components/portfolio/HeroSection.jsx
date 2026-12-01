@@ -7,7 +7,7 @@ import { Download } from "lucide-react";
 const PROFILE_IMG =
   "https://res.cloudinary.com/doxeuimhd/image/upload/v1775880807/WhatsApp_Image_2026-04-11_at_9.33.43_AM_1_p6lqsy.jpg";
 const RESUME_URL =
-  "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69b56a37418a4de906846443/2b325b82e_Ganesh_Manchala_Resume.pdf";
+  "https://ai-resume-builder-ochre-five.vercel.app/public/resume/69772a5e8be16f9def9c10bc";
 
 export default function HeroSection() {
   const handleDownloadResume = () => window.open(RESUME_URL, "_blank");
